@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": -3405, "objective": -3405, "improves_record": true, "supply_upper_photons_cm2_s": "0.000393550076", "demand_lower_photons_cm2_s": "0.000726102138", "shortfall_lower_photons_cm2_s": "0.000332552062", "message": "Certified a positive conditional shortfall"}
